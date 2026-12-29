@@ -1,0 +1,20 @@
+# local config and state
+config.json
+urls.json
+state.json
+state-texts/
+*.backup.xlsx
+*.xlsx
+sf_records.json
+# outputs
+mention-prefetch-*.txt
+changed-*.txt
+handoffs/
+approvals/
+ACTION_LOG.md
+# env and python
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store

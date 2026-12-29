@@ -1,0 +1,16 @@
+{
+  "brand_word": "<BRAND>",
+  "own_hosts": [
+    "<yourcompany.com>"
+  ],
+  "domain_terms": [
+    "<yourcompany.com>"
+  ],
+  "context_regex": "<industry words, e.g. accounting|bookkeep|month[- ]end>",
+  "hn_queries": [
+    "<BRAND> <industry term>"
+  ],
+  "gnews_queries": [
+    "\"<BRAND>\" <industry term>"
+  ]
+}

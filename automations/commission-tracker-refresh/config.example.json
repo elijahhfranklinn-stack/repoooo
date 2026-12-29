@@ -1,0 +1,14 @@
+{
+  "crm_user_id": "<YOUR_CRM_USER_ID>",
+  "start": "2026-01-01T00:00:00Z",
+  "extra_where": "AND <SEGMENT_FIELD> = '<SEGMENT>'",
+  "sourced_value": "<SOURCED_PICKLIST_VALUE>",
+  "no_show_loss_reason": "<NO_SHOW_LOSS_REASON>",
+  "fields": {
+    "attribution": "<ATTRIBUTION_FIELD>",
+    "held_date": "<HELD_DATE_FIELD>",
+    "first_meeting": "<FIRST_MEETING_FIELD>",
+    "pipeline_source": "<PIPELINE_SOURCE_FIELD>",
+    "loss_reason": "<LOSS_REASON_FIELD>"
+  }
+}
